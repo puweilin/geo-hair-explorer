@@ -1,5 +1,87 @@
 [
   {
+    "Accession": "GSE220239",
+    "Title": "Effect of wounding on HFSC [ATAC-Seq]",
+    "Organism": "Mus musculus",
+    "Data_Type": "bulk RNA-seq",
+    "Sample_Count": 2,
+    "Platform": "24247",
+    "Country": "USA",
+    "Lab": "Miao Lab",
+    "Institute": "university of Chicago",
+    "Contributors": "Truong Cynthia; Vuchkovska Aleksandra; Guo Weijie; Miao Yuxuan",
+    "PubMed_IDs": "",
+    "Supplementary_Size": "N/A",
+    "Summary": "During wound healing, stem cells, specialized cells that can differentiate into various lineages, are mobilized from their niches to repair the injured site. Here, stem cells encounter a highly inflammatory environment mediated by immune cells, which remove dead cells and pathogens, while the stem cells initiate the tissue repair process. How stem cells prevail in inflammatory settings while maintaining their self-renewal capacity and ability to restore tissue homeostasis remains unknown. Using a model of frequently encountered mild skin wounding, we found that upon migrating into the wound bed, hair follicle stem cells (HFSCs) protect themselves by acquiring an immune-like phenotype that enables them to shape an immune-suppressive environment. By upregulating CD80, an immunomodulatory molecule that provides co-stimulatory signals to T cells, HFSCs govern the expansion and/or differentiation of extrathymic regulatory T cells (Tregs). Tregs protect the stem cells from collateral damage from neutrophils, immune cells which are necessary for clearing pathogens and cellular debris during the early stages of wound healing but can harm stem cells if left unchecked. Thus, Tregs protect the stem cells from collateral damage. Together, this study uncovers the remarkable ability of tissue stem cells to modulate the immune composition in the environment to protect themselves and ensure proper tissue repair.",
+    "Overall_Design": "HFSCs from unwounded or Day 3 wounded skin were FACS-sorted using linage tracing markers and sorted cells were prepared for ATACseq",
+    "AI_Summary_CN": "本研究探讨皮肤创伤后毛囊干细胞（HFSCs）在炎症微环境中维持自我更新与组织修复能力的机制。采用bulk RNA-seq及ATAC-seq技术，分析HFSCs迁移至创面后的转录与染色质可及性变化。发现HFSCs获得免疫样表型，通过上调CD80等分子营造免疫抑制环境。该研究揭示了干细胞与免疫系统互作的新机制，为组织再生提供理论依据。",
+    "AI_Summary": "本研究探讨皮肤创伤后毛囊干细胞（HFSCs）在炎症微环境中维持自我更新与组织修复能力的机制。采用bulk RNA-seq及ATAC-seq技术，分析HFSCs迁移至创面后的转录与染色质可及性变化。发现HFSCs获得免疫样表型，通过上调CD80等分子营造免疫抑制环境。该研究揭示了干细胞与免疫系统互作的新机制，为组织再生提供理论依据。",
+    "GEO_Link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE220239",
+    "Submission_Date": "2026/12/01",
+    "Relevance_Decision": "include",
+    "Relevance_Score": 23,
+    "Relevance_Reason": "实验设计明确包含毛囊、头皮、毛周期或相关细胞/样本",
+    "Relevance_Evidence": {
+      "title": [
+        "hair_follicle_stem_cell"
+      ],
+      "summary": [
+        "hair_follicle",
+        "hair_follicle_stem_cell"
+      ],
+      "overall_design": [
+        "hair_follicle_stem_cell"
+      ],
+      "summary_sample": [
+        "hair_follicle",
+        "hair_follicle_stem_cell"
+      ],
+      "incidental": [],
+      "off_topic": []
+    },
+    "Relevance_Final_Source": "two_stage_rule"
+  },
+  {
+    "Accession": "GSE220240",
+    "Title": "Effect of wounding on HFSC [RNA-seq]",
+    "Organism": "Mus musculus",
+    "Data_Type": "bulk RNA-seq",
+    "Sample_Count": 4,
+    "Platform": "24247",
+    "Country": "USA",
+    "Lab": "Miao Lab",
+    "Institute": "university of Chicago",
+    "Contributors": "Vuchkovska Aleksandra; Guo Weijie",
+    "PubMed_IDs": "",
+    "Supplementary_Size": "N/A",
+    "Summary": "During wound healing, stem cells, specialized cells that can differentiate into various lineages, are mobilized from their niches to repair the injured site. Here, stem cells encounter a highly inflammatory environment mediated by immune cells, which remove dead cells and pathogens, while the stem cells initiate the tissue repair process. How stem cells prevail in inflammatory settings while maintaining their self-renewal capacity and ability to restore tissue homeostasis remains unknown. Using a model of frequently encountered mild skin wounding, we found that upon migrating into the wound bed, hair follicle stem cells (HFSCs) protect themselves by acquiring an immune-like phenotype that enables them to shape an immune-suppressive environment. By upregulating CD80, an immunomodulatory molecule that provides co-stimulatory signals to T cells, HFSCs govern the expansion and/or differentiation of extrathymic regulatory T cells (Tregs). Tregs protect the stem cells from collateral damage from neutrophils, immune cells which are necessary for clearing pathogens and cellular debris during the early stages of wound healing but can harm stem cells if left unchecked. Thus, Tregs protect the stem cells from collateral damage. Together, this study uncovers the remarkable ability of tissue stem cells to modulate the immune composition in the environment to protect themselves and ensure proper tissue repair.",
+    "Overall_Design": "Comparative gene expression profiling analysis of RNA-seq data for unwounded and wounded skin",
+    "AI_Summary_CN": "本研究探讨皮肤创伤后毛囊干细胞（HFSCs）在炎症微环境中维持自我更新与组织修复能力的机制。采用bulk RNA-seq技术分析创伤前后HFSCs的转录组变化。研究发现，HFSCs迁移至创床后获得类免疫表型，通过上调CD80等免疫调节分子营造免疫抑制环境，从而保护自身并促进愈合。该成果揭示了干细胞与免疫系统交互的新机制。",
+    "AI_Summary": "本研究探讨皮肤创伤后毛囊干细胞（HFSCs）在炎症微环境中维持自我更新与组织修复能力的机制。采用bulk RNA-seq技术分析创伤前后HFSCs的转录组变化。研究发现，HFSCs迁移至创床后获得类免疫表型，通过上调CD80等免疫调节分子营造免疫抑制环境，从而保护自身并促进愈合。该成果揭示了干细胞与免疫系统交互的新机制。",
+    "GEO_Link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE220240",
+    "Submission_Date": "2026/12/01",
+    "Relevance_Decision": "include",
+    "Relevance_Score": 17,
+    "Relevance_Reason": "标题以毛囊、毛发生物学或脱发为主要研究主题",
+    "Relevance_Evidence": {
+      "title": [
+        "hair_follicle_stem_cell"
+      ],
+      "summary": [
+        "hair_follicle",
+        "hair_follicle_stem_cell"
+      ],
+      "overall_design": [],
+      "summary_sample": [
+        "hair_follicle",
+        "hair_follicle_stem_cell"
+      ],
+      "incidental": [],
+      "off_topic": []
+    },
+    "Relevance_Final_Source": "two_stage_rule"
+  },
+  {
     "Accession": "GSE314678",
     "Title": "Immune cells adapt to distinct stem cell niches to govern tissue homeostasis [bulkRNA-seq]",
     "Organism": "Mus musculus",
